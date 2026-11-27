@@ -34,3 +34,9 @@ pixabay:46989 short-6 https://pixabay.com/videos/id-46989/
 pixabay:27230 short-6 https://pixabay.com/videos/id-27230/
 pixabay:232641 short-6 https://pixabay.com/videos/id-232641/
 pixabay:6096 short-6 https://pixabay.com/videos/id-6096/
+pixabay:282995 short-7 https://pixabay.com/videos/id-282995/
+pixabay:142804 short-7 https://pixabay.com/videos/id-142804/
+pixabay:275052 short-7 https://pixabay.com/videos/id-275052/
+pixabay:27539 short-7 https://pixabay.com/videos/id-27539/
+pixabay:237643 short-7 https://pixabay.com/videos/id-237643/
+pixabay:233390 short-7 https://pixabay.com/videos/id-233390/
